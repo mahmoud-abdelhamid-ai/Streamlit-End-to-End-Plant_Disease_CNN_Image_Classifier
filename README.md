@@ -34,7 +34,7 @@ Streamlit-End-to-End-Plant_Disease_CNN_Image_Classifier/
 ## 🔧 Installation & Setup
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/0Xuser100/Streamlit-End-to-End-Plant_Disease_CNN_Image_Classifier.git
+git clone https://github.com/mahmoud-abdelhamid-ai/Streamlit-End-to-End-Plant_Disease_CNN_Image_Classifier.git
 cd Streamlit-End-to-End-Plant_Disease_CNN_Image_Classifier
 ```
 
@@ -64,5 +64,5 @@ This project is licensed under the **MIT License**.
 Feel free to contribute! Open an **issue** or submit a **pull request**.
 
 ## 📬 Contact
-For any queries, reach out via **[LinkedIn](https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/)** or **[GitHub](https://github.com/0Xuser100/)**.
+For any queries, reach out via **[LinkedIn](https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/)** or **[GitHub](https://github.com/mahmoud-abdelhamid-ai/)**.
 
